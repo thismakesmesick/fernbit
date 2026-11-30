@@ -16,16 +16,15 @@
 <nav id="main-navigation">
     <ul>
         <li><a href="index.html">Home</a></li>
-<li><a href="about.html">About</a></li>
- <li>
-    <a href="https://thismakesmesick.tumblr.com/?source=share" target="_blank">
-        Tumblr
-    </a>
+        <li>
+            <a href="https://thismakesmesick.tumblr.com/?source=share" target="_blank">
+                Tumblr
+            </a>
         </li>
         <li><a href="contact.html">Contact</a></li>
-
     </ul>
 </nav>
+
 <main id="main-content">
 
 <section id="featured-posts">
@@ -34,9 +33,17 @@
 
     <div class="carousel">
 
-        <a class="post-card active" href="blog%20posts/03-05-26.html">
+        <a class="post-card active" href="blog%20posts/post2.html">
 
-            <p class="post-date">03 May 2026</p>
+            <h2>Untitled</h2>
+
+            <p>
+                Placeholder for a future post.
+            </p>
+
+        </a>
+
+        <a class="post-card" href="blog%20posts/03-05-26.html">
 
             <h2>Jenlena Is Too Relatable</h2>
 
@@ -48,21 +55,7 @@
 
         </a>
 
-        <a class="post-card" href="blog%20posts/post2.html">
-
-            <p class="post-date">Coming Soon</p>
-
-            <h2>Untitled</h2>
-
-            <p>
-                Placeholder for a future post.
-            </p>
-
-        </a>
-
         <a class="post-card" href="blog%20posts/post3.html">
-
-            <p class="post-date">Coming Soon</p>
 
             <h2>Untitled</h2>
 
@@ -85,8 +78,11 @@
     <button class="dot"></button>
 
 </div>
+
 <p id="carousel-counter">1 / 3</p>
+
 </main>
+
 <script>
 
 const cards = document.querySelectorAll(".post-card");
@@ -105,8 +101,9 @@ function showCard(index) {
     });
 
     current = index;
+
     document.getElementById("carousel-counter").textContent =
-    `${index + 1} / ${cards.length}`;
+        `${index + 1} / ${cards.length}`;
 }
 
 document.getElementById("next").addEventListener("click", () => {
